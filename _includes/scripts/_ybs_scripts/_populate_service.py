@@ -154,10 +154,14 @@ SECTIONS = [
     {
         "key":           "external_reviewer",
         "title":         "external reviewer -- conferences (selected)",
-        "margin_bottom": 120,
+        "margin_bottom": 20,
         "renderer":      render_external_reviewer,
     },
 ]
+
+# Space below the last rendered section, so the page doesn't end flush
+# against the footer (whichever section happens to come last).
+PAGE_END_MARGIN = 120
 
 
 def render_section(title: str, margin_bottom: int, item_lines: List[str]) -> str:
@@ -181,13 +185,14 @@ def render_section(title: str, margin_bottom: int, item_lines: List[str]) -> str
 
 
 def generate_body(data: Dict[str, Any]) -> str:
+    present = [(sec, data.get(sec["key"], [])) for sec in SECTIONS]
+    present = [(sec, entries) for sec, entries in present if entries]
     parts: List[str] = []
-    for sec in SECTIONS:
-        entries = data.get(sec["key"], [])
-        if not entries:
-            continue
+    for i, (sec, entries) in enumerate(present):
         item_lines = [sec["renderer"](e) for e in entries]
-        parts.append(render_section(sec["title"], sec["margin_bottom"], item_lines))
+        is_last = i == len(present) - 1
+        margin_bottom = PAGE_END_MARGIN if is_last else sec["margin_bottom"]
+        parts.append(render_section(sec["title"], margin_bottom, item_lines))
     return "\n".join(parts)
 
 # ---------------------------------------------------------------------------
