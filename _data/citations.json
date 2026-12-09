@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Subhadeep Sarkar",
-    "citedby": 2415,
+    "citedby": 2429,
     "hindex": 18,
     "i10index": 23
   },
@@ -32,7 +32,7 @@
       "year": 2015,
       "venue": "IEEE Journal of Biomedical and Health Informatics 19 (2), 541-548",
       "abstract": "",
-      "cited_by": 158,
+      "cited_by": 159,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:u5HHmVD_uO8C",
       "eprint": ""
     },
@@ -42,7 +42,7 @@
       "year": 2021,
       "venue": "Proceedings of the VLDB Endowment 11 (14), 2216 - 2229",
       "abstract": "",
-      "cited_by": 122,
+      "cited_by": 125,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:5Ul4iDaHHb8C",
       "eprint": ""
     },
@@ -62,7 +62,7 @@
       "year": 2020,
       "venue": "Proceedings of the 2020 ACM SIGMOD International Conference on Management of ...",
       "abstract": "",
-      "cited_by": 117,
+      "cited_by": 119,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:SeFeTyx0c_EC",
       "eprint": ""
     },
@@ -72,7 +72,7 @@
       "year": 2015,
       "venue": "IEEE Transactions of Computers 64 (10), 2912 - 2925",
       "abstract": "",
-      "cited_by": 84,
+      "cited_by": 85,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:TQgYirikUcIC",
       "eprint": ""
     },
@@ -82,7 +82,7 @@
       "year": 2020,
       "venue": "IEEE Systems Journal 15 (3), 4413-4420",
       "abstract": "",
-      "cited_by": 61,
+      "cited_by": 62,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:4fKUyHm3Qg0C",
       "eprint": ""
     },
@@ -97,6 +97,16 @@
       "eprint": ""
     },
     {
+      "title": "Towards Enforcement of the EU GDPR: Enabling Data Erasure",
+      "authors": "S Sarkar, JP Banâtre, L Rilling, C Morin",
+      "year": 2018,
+      "venue": "IEEE International Conference of Internet of Things (iThings), 2018, 1-8",
+      "abstract": "",
+      "cited_by": 40,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:pqnbT2bcN3wC",
+      "eprint": ""
+    },
+    {
       "title": "The LSM Design Space and its Read Optimizations",
       "authors": "S Sarkar, N Dayan, M Athanassoulis",
       "year": 2023,
@@ -104,16 +114,6 @@
       "abstract": "",
       "cited_by": 38,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:BrmTIyaxlBUC",
-      "eprint": ""
-    },
-    {
-      "title": "Towards Enforcement of the EU GDPR: Enabling Data Erasure",
-      "authors": "S Sarkar, JP Banâtre, L Rilling, C Morin",
-      "year": 2018,
-      "venue": "IEEE International Conference of Internet of Things (iThings), 2018, 1-8",
-      "abstract": "",
-      "cited_by": 38,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:pqnbT2bcN3wC",
       "eprint": ""
     },
     {
@@ -167,16 +167,6 @@
       "eprint": ""
     },
     {
-      "title": "KVBench: A Key-Value Benchmarking Suite",
-      "authors": "Z Zhu, A Saha, M Athanassoulis, S Sarkar",
-      "year": 2024,
-      "venue": "Proceedings of the Tenth International Workshop on Testing Database Systems ...",
-      "abstract": "",
-      "cited_by": 19,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:HE397vMXCloC",
-      "eprint": ""
-    },
-    {
       "title": "Privacy-aware blind cloud framework for advanced healthcare",
       "authors": "S Sarkar, S Chatterjee, S Misra, R Kudupudi",
       "year": 2017,
@@ -184,6 +174,16 @@
       "abstract": "",
       "cited_by": 19,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:2P1L_qKh6hAC",
+      "eprint": ""
+    },
+    {
+      "title": "KVBench: A Key-Value Benchmarking Suite",
+      "authors": "Z Zhu, A Saha, M Athanassoulis, S Sarkar",
+      "year": 2024,
+      "venue": "Proceedings of the Tenth International Workshop on Testing Database Systems ...",
+      "abstract": "",
+      "cited_by": 18,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:HE397vMXCloC",
       "eprint": ""
     },
     {
@@ -197,6 +197,16 @@
       "eprint": ""
     },
     {
+      "title": "Enabling timely and persistent deletion in LSM-engines",
+      "authors": "S Sarkar, TI Papon, D Staratzis, Z Zhu, M Athanassoulis",
+      "year": 2023,
+      "venue": "ACM transactions on database systems 48 (3), 1-40",
+      "abstract": "",
+      "cited_by": 14,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:t6usbXjVLHcC",
+      "eprint": ""
+    },
+    {
       "title": "BoDS: A Benchmark on Data Sortedness",
       "authors": "A Raman, K Karatsenidis, S Sarkar, M Olma, M Athanassoulis",
       "year": 2022,
@@ -204,16 +214,6 @@
       "abstract": "",
       "cited_by": 14,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:D_sINldO8mEC",
-      "eprint": ""
-    },
-    {
-      "title": "Enabling timely and persistent deletion in LSM-engines",
-      "authors": "S Sarkar, TI Papon, D Staratzis, Z Zhu, M Athanassoulis",
-      "year": 2023,
-      "venue": "ACM transactions on database systems 48 (3), 1-40",
-      "abstract": "",
-      "cited_by": 13,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:t6usbXjVLHcC",
       "eprint": ""
     },
     {
@@ -247,6 +247,16 @@
       "eprint": ""
     },
     {
+      "title": "Acheron: Persisting Tombstones in LSM Engines",
+      "authors": "Z Zhu, S Sarkar, M Athanassoulis",
+      "year": 2023,
+      "venue": "In Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "abstract": "",
+      "cited_by": 9,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:mvPsJ3kp5DgC",
+      "eprint": ""
+    },
+    {
       "title": "Sensors, Cloud, and Fog: The Enabling Technologies for the Internet of Things",
       "authors": "S Misra, S Sarkar, S Chatterjee",
       "year": 2019,
@@ -257,13 +267,13 @@
       "eprint": ""
     },
     {
-      "title": "Acheron: Persisting Tombstones in LSM Engines",
-      "authors": "Z Zhu, S Sarkar, M Athanassoulis",
-      "year": 2023,
-      "venue": "In Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "title": "QuIT your B+-tree for the Quick Insertion Tree",
+      "authors": "A Raman, K Karatsenidis, S Xie, M Olma, S Sarkar, M Athanassoulis",
+      "year": 2025,
+      "venue": "In Proceedings of the International Conference on Extending Database ...",
       "abstract": "",
-      "cited_by": 8,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:mvPsJ3kp5DgC",
+      "cited_by": 7,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:AXPGKjj_ei8C",
       "eprint": ""
     },
     {
@@ -277,13 +287,13 @@
       "eprint": ""
     },
     {
-      "title": "QuIT your B+-tree for the Quick Insertion Tree",
-      "authors": "A Raman, K Karatsenidis, S Xie, M Olma, S Sarkar, M Athanassoulis",
+      "title": "Eliminating the Hidden Cost of Zone Management in ZNS SSDs",
+      "authors": "T Bagashvili, TI Papon, S Sarkar, M Athanassoulis",
       "year": 2025,
-      "venue": "In Proceedings of the International Conference on Extending Database ...",
+      "venue": "arXiv preprint arXiv:2511.04687",
       "abstract": "",
-      "cited_by": 6,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:AXPGKjj_ei8C",
+      "cited_by": 3,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:JoZmwDi-zQgC",
       "eprint": ""
     },
     {
@@ -354,16 +364,6 @@
       "abstract": "",
       "cited_by": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:_B80troHkn4C",
-      "eprint": ""
-    },
-    {
-      "title": "Eliminating the Hidden Cost of Zone Management in ZNS SSDs",
-      "authors": "T Bagashvili, TI Papon, S Sarkar, M Athanassoulis",
-      "year": 2025,
-      "venue": "arXiv preprint arXiv:2511.04687",
-      "abstract": "",
-      "cited_by": 1,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lKxl5G4AAAAJ&pagesize=100&citation_for_view=lKxl5G4AAAAJ:JoZmwDi-zQgC",
       "eprint": ""
     },
     {
